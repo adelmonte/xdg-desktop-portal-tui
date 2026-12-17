@@ -3,6 +3,8 @@
 > The Open and Save dialog for [file-browser-tui](https://github.com/adelmonte/file-browser-tui),
 > a Dolphin-like file manager for kitty. Install both to use it as your system's file dialog.
 
+![file-browser-tui, which opens as the dialog](https://raw.githubusercontent.com/adelmonte/file-browser-tui/master/demo.png)
+
 An [xdg-desktop-portal](https://flatpak.github.io/xdg-desktop-portal/) file chooser.
 When Firefox, Chromium, a Flatpak app or any other program asks the portal for a file,
 it opens file-browser-tui in a kitty window to pick with, instead of a GTK or KDE
