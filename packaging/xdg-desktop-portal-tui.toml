@@ -1,0 +1,2 @@
+description = "Desktop portal backend (file chooser in a terminal)"
+run = "/usr/lib/xdg-desktop-portal-tui"
