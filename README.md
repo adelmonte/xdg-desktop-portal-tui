@@ -102,4 +102,4 @@ the program gives up on the dialog, the portal's `Close` ends the window.
 
 ## License
 
-GPL-3.0-only
+GPL-3.0-or-later
